@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Ocean Notes</string>
+    <string name="new_note">New Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="untitled">Untitled</string>
+    <string name="empty_notes_title">No notes yet</string>
+    <string name="empty_notes_sub">Tap the + button to create your first note.</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="validation_empty">Enter a title or content to save</string>
+    <string name="note_saved">Note saved</string>
+    <string name="note_updated">Note updated</string>
+    <string name="note_deleted">Note deleted</string>
+</resources>
